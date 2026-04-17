@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-render-aiven-lab101",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atentarjornel2-max/nodejs-render-aiven-lab101.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/atentarjornel2-max/nodejs-render-aiven-lab101/issues"
+  },
+  "homepage": "https://github.com/atentarjornel2-max/nodejs-render-aiven-lab101#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.1"
+  }
+}
